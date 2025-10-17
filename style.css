@@ -1,0 +1,139 @@
+/* ----------------------------- */
+/* ESTILOS GENERALES */
+/* ----------------------------- */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    color: #3E1E68;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* ----------------------------- */
+/* ENCABEZADO */
+/* ----------------------------- */
+
+header {
+    background-color: #3E1E68; /* Fondo morado oscuro */
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+#theme-toggle {
+    background-color: #E45A92; /* Rosa fuerte */
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#theme-toggle:hover {
+    background-color: #FFACAC; /* Rosa claro al pasar el mouse */
+}
+
+/* ----------------------------- */
+/* SECCIONES */
+/* ----------------------------- */
+
+section {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* ----------------------------- */
+/* SERVICIOS */
+/* ----------------------------- */
+
+.servicios-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.servicio {
+    flex: 1;
+    text-align: center;
+    background-color: #F8F0FB;
+    padding: 1rem;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(62, 30, 104, 0.2);
+    color: #3E1E68;
+}
+
+.servicio:hover {
+    background-color: #FFACAC;
+    color: white;
+}
+
+/* ----------------------------- */
+/* FORMULARIO */
+/* ----------------------------- */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+input, button {
+    padding: 0.7rem;
+    font-size: 1rem;
+    border: 1px solid #5D2F77;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #E45A92;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #FFACAC;
+}
+
+/* ----------------------------- */
+/* TEMA OSCURO */
+/* ----------------------------- */
+
+body.dark {
+    background-color: #3E1E68;
+    color: #f9fafb;
+}
+
+body.dark header {
+    background-color: #5D2F77;
+}
+
+body.dark .servicio {
+    background-color: #5D2F77;
+    color: #FFACAC;
+}
+
+body.dark input, 
+body.dark button {
+    background-color: #5D2F77;
+    color: #FFACAC;
+    border: 1px solid #E45A92;
+}
+
+body.dark #theme-toggle {
+    background-color: #E45A92;
+    color: white;
+}
+
+body.dark #theme-toggle:hover {
+    background-color: #FFACAC;
+    color: #3E1E68;
+}
